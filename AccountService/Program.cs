@@ -1,6 +1,6 @@
 using System.Text.Json.Serialization;
 
-namespace accounts;
+namespace AccountService;
 
 public class Program
 {

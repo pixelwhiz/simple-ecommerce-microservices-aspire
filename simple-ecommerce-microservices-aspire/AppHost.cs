@@ -1,11 +1,7 @@
 var builder = DistributedApplication.CreateBuilder(args);
 
-builder.AddProject<Projects.products>("products");
-
-builder.AddProject<Projects.transactions>("transactions");
-
-builder.AddProject<Projects.accounts>("accounts");
-
-
+builder.AddProject<Projects.AccountService>("AccountService");
+builder.AddProject<Projects.ProductService>("ProductService");
+builder.AddProject<Projects.TransactionService>("TransactionService");
 
 builder.Build().Run();

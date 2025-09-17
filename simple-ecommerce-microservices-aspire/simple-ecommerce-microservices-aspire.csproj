@@ -15,9 +15,9 @@
     </ItemGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\accounts\accounts.csproj" />
-      <ProjectReference Include="..\products\products.csproj" />
-      <ProjectReference Include="..\transactions\transactions.csproj" />
+      <ProjectReference Include="..\AccountService\AccountService.csproj" />
+      <ProjectReference Include="..\ProductService\ProductService.csproj" />
+      <ProjectReference Include="..\TransactionService\TransactionService.csproj" />
     </ItemGroup>
 
 </Project>
